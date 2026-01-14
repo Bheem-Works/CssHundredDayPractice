@@ -52,7 +52,7 @@
           <div class="leftHomepad">
             <button type="button">-</button>
 
-            <button type="button">
+            <button type="button" class="redButton">
               <i
                 class="fa-solid fa-phone"
                 style="transform: rotate(135deg); color: red"
@@ -77,5 +77,15 @@
         </div>
       </div>
     </div>
+
+    <script>
+      const display = document.querySelector(".display-text");
+      const hangUpButton = document.querySelector(".redButton");
+
+      hangUpButton.addEventListener("click", function () {
+        display.innerText = "WELCOME";
+        display.console.log("hello");
+      });
+    </script>
   </body>
 </html>
